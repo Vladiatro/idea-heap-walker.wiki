@@ -18,4 +18,5 @@ You wrote a simple test program that measures average occupied memory when using
 * Resume the program.
 * When the breakpoint reached, open 'Memory content' tab, and open 'Usage' tab there. What do you see?
 * Try changing the threshold, clicking on darker colors' pies to filter instances.
+* Do the same with initial code version. What's the difference between them?
 * Right-click on bad instances, then 'Show referring objects'. Use this information to find a possible solution.
