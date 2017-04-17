@@ -28,12 +28,12 @@ Hover the cursor on a pie, and you will see where these objects were created.
 
 You can switch to ___methods___ aggregation, and creation places will be grouped by method:
 
-<img alt="Select class screenshot" src="http://falsetrue.net/prof/ViewMethodPie.png" width="400" />
+<img alt="Method aggregation screenshot" src="http://falsetrue.net/prof/ViewMethodPie.png" width="400" />
 
 ### Filtering
 
 Click on a pie:
 
-<img alt="Select class screenshot" src="http://falsetrue.net/prof/CreationFilter.png" width="700" />
+<img alt="Filtering screenshot" src="http://falsetrue.net/prof/CreationFilter.png" width="700" />
 
 You will see only objects created in corresponding place. Click again to clear filtering.
