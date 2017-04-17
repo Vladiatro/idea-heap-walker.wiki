@@ -9,7 +9,7 @@ Read more on the corresponding pages.
 
 ### Installing the plugin
 * Download the plugin [here](http://falsetrue.net/prof/idea-profiler.jar).
-* Copy the file to the .IntelliJIDEAxx/config/plugins folder, and then (re)start the IDE.
+* Settings > Plugins > Install plugin from disk... OR copy the file to the .IntelliJIDEAxx/config/plugins folder, and then (re)start the IDE.
 * Select File | Settings.
 * Under IDE Settings, click Plugins.
 * In the Plugins area, open the Installed tab, and then select the check-box next to 'Simple Java Profiler'.
