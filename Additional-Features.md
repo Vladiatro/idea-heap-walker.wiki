@@ -16,6 +16,6 @@ You can use all available charts for filtering. Once you click on one of it, oth
 
 ## Several Debug Sessions
 
-The plugins supports several debug sessions. To switch between them in the plugin, just switch to the needed session in the standard debugger panel:
+The plugin supports several debug sessions. To switch between them in the plugin, just switch to the needed session in the standard debugger panel:
 
 <img alt="Debug session switch screenshot" src="http://falsetrue.net/prof/Switch.png" width="600" />
