@@ -1,6 +1,6 @@
 # Tasks
 
-Read ([wiki](Home) before beginning. Put answers and feedback in this [Google form](https://goo.gl/forms/eSx7KFmsXszyORL02). Thank you!
+Read the [wiki](Home) before beginning. Put answers and feedback in this [Google form](https://goo.gl/forms/eSx7KFmsXszyORL02). Thank you!
 
 ## Task 1. Incredible List
 You like writing your own library implementations because you judiciously think that existing ones are buggy, so you created the CoolArrayList class which implements List interface. Then you've added it to your e-commerce website to contain items you have (class com.example.list.Item). It contains item's name and its count.
