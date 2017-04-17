@@ -30,6 +30,12 @@ You can switch to ___methods___ aggregation, and creation places will be grouped
 
 <img alt="Method aggregation screenshot" src="http://falsetrue.net/prof/ViewMethodPie.png" width="400" />
 
+Also you can disable N/A item for more detailed view:
+
+<img alt="N/A enabled screenshot" src="http://falsetrue.net/prof/na-on.png" width="400" />
+
+<img alt="N/A disabled screenshot" src="http://falsetrue.net/prof/na-off.png" width="400" />
+
 ### Filtering
 
 Click on a pie:
