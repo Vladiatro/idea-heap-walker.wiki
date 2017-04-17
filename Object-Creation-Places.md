@@ -1,7 +1,7 @@
 The extension can track stack traces when objects are created. **Not available for arrays**.
 
 ## Enabling
-Select needed class in the left table:
+Select needed class in the left table ([speed search](Additional-Features#speed-class-search) can be applied):
 
 <img alt="Select class screenshot" src="http://falsetrue.net/prof/SelectClass.png" width="400" />
 
@@ -36,4 +36,4 @@ Click on a pie:
 
 <img alt="Filtering screenshot" src="http://falsetrue.net/prof/CreationFilter.png" width="700" />
 
-You will see only objects created in corresponding place. Click again to clear filtering.
+You will see only objects created in corresponding place. Click again to clear filtering. You can [combine](Additional-Features#multi-filterings) this filtering with other ones.
