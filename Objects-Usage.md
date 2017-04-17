@@ -34,7 +34,7 @@ It seems logical since if you don't need class' fields, you probably won't need 
 * Behavior may be unexpected when not all threads are suspended during a breakpoint.
 
 ## Enabling
-Select needed class in the left table:
+Select needed class in the left table ([speed search](Additional-Features#speed-class-search) can be applied):
 
 <img alt="Select class screenshot" src="http://falsetrue.net/prof/SelectClass.png" width="400" />
 
@@ -68,4 +68,4 @@ Click on a pie:
 
 <img alt="Filtering screenshot" src="http://falsetrue.net/prof/UsageFiltering.png" width="700" />
 
-You will see only objects accessed in corresponding time (see the rectangles before them). Click again to clear filtering.
+You will see only objects accessed in corresponding time (see the rectangles before them). Click again to clear filtering. You can [combine](Additional-Features#multi-filterings) this filtering with other ones.
