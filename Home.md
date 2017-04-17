@@ -6,3 +6,13 @@ This is an educational plugin for profiling Java application, which will help yo
 Also there are features like [finding an object in the heap](Additional-Features#show-in-heap) from the IDEA's debug view, and [multi-filterings](Additional-Features#multi-filterings).
 
 Read more on the corresponding pages.
+
+### Installing the plugin
+* Download the plugin [here](http://falsetrue.net/prof/idea-profiler.jar).
+* Copy the file to the .IntelliJIDEAxx/config/plugins folder, and then (re)start the IDE.
+* Select File | Settings.
+* Under IDE Settings, click Plugins.
+* In the Plugins area, open the Installed tab, and then select the check-box next to 'Simple Java Profiler'.
+* Click OK, restart the IDE.
+
+You can disable the plugin using the same way - just un-select that check-box.
