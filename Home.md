@@ -14,5 +14,6 @@ Read more on the corresponding pages.
 * Under IDE Settings, click Plugins.
 * In the Plugins area, open the Installed tab, and then select the check-box next to 'Simple Java Profiler'.
 * Click OK, restart the IDE.
+* If you can't see any panels in the project, just click a small button in the left-bottom corner of the IDE.
 
 You can disable the plugin using the same way - just un-select that check-box.
