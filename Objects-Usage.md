@@ -30,8 +30,7 @@ It seems logical since if you don't need class' fields, you probably won't need 
 
 ## Time Handling
 * There may be significant time delays, so the given time doesn't precisely represent usage time in a real system.
-* It's not counted during breakpoints. That means that if you suspended your program for an hour, objects created before the breakpoint won't be considered as very old ones.
-* Behavior may be unexpected when not all threads are suspended during a breakpoint.
+* It's not counted during breakpoints. It means that if you suspended your program for an hour, objects created before the breakpoint won't be considered as very old ones.
 
 ## Enabling
 Select needed class in the left table ([speed search](Additional-Features#speed-class-search) can be applied):
