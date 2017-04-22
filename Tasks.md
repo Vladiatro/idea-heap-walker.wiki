@@ -8,7 +8,7 @@ You like writing your own library implementations because you judiciously think 
 You wrote a simple test program that measures average occupied memory when using some kind of a list. Unfortunately, the results are sad: standard ArrayList occupies less space than your amazing CoolArrayList. Where is the problem? Try doing it using existing debugger, this profiler, and combination of them.
 
 ### What to do
-* Download the [sources](http://falsetrue.net/prof/Task1_List.zip) and create an IDEA project from them.
+* Clone the [task sources repository](https://github.com/Vladiatro/Task1_List) and create an IDEA project from them.
 * Run the com.example.list.Main class, remember the result. You may do it several times.
 * Comment line 46 and uncomment line 47 in the Main.java file. Run the program again.
 * Compare the results.
